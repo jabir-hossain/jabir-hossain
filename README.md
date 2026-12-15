@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Jabir 👋
 
-<!--
-**jabir-hossain/jabir-hossain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Digital Creator & AI Technology Explorer**
 
-Here are some ideas to get you started:
+I'm a student learning through personal projects and experimentation. I'm interested in AI, website creation and creative direction, and I'm building my skills one project at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm exploring
+
+- Artificial intelligence and emerging technologies
+- Website creation and digital experiences
+- Creative direction and visual design
+- AI-assisted creative experiments
+- Digital products and entrepreneurship
+
+## Projects
+
+- **[AVENOR](https://avenorworld.github.io/)**: a self-initiated premium streetwear brand concept. It covers brand identity, typography and colour, apparel concepts, product mockups and campaign visuals. Slogan: "QUIET BY DESIGN."
+- **[Previous portfolio](https://jabir-hossain.framer.website)**: an earlier personal portfolio built with Framer, where I first explored layout, UI design and website customization.
+
+## Currently
+
+Learning, experimenting and documenting my work as I go.
